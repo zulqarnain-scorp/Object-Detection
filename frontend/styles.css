@@ -1,0 +1,23 @@
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #0b1020; color: #edf2ff; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top right, #203a78 0, transparent 38%), #0b1020; }
+.shell { width: min(1100px, calc(100% - 32px)); margin: 0 auto; padding: 64px 0; }
+.hero { max-width: 720px; margin-bottom: 32px; }
+.eyebrow { letter-spacing: .16em; color: #72e2c1; font-weight: 700; font-size: .75rem; }
+h1 { font-size: clamp(2.35rem, 7vw, 4.6rem); line-height: 1; margin: 10px 0 18px; }
+h2 { font-size: 1.05rem; margin: 0; }
+.hero > p:last-child { color: #bac6e6; font-size: 1.1rem; line-height: 1.6; }
+.panel, .image-card { background: rgba(22, 30, 55, .88); border: 1px solid #344368; border-radius: 18px; box-shadow: 0 16px 45px rgba(0,0,0,.22); }
+.panel { padding: 24px; }
+.dropzone { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 8px; margin-top: 18px; min-height: 180px; border: 2px dashed #5e74a7; border-radius: 13px; color: #bac6e6; cursor: pointer; transition: .2s ease; }
+.dropzone:hover, .dropzone.dragging { border-color: #72e2c1; background: #172640; color: #fff; }
+.upload-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #274578; color: #72e2c1; font-size: 1.7rem; }
+.file-name, .status { min-height: 1.4em; color: #bac6e6; }
+.status.error { color: #ff9b9b; }.status.success { color: #72e2c1; }
+button, .secondary { display: inline-flex; justify-content: center; align-items: center; border: 0; border-radius: 10px; padding: 12px 18px; font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; }
+.primary { color: #0a1723; background: #72e2c1; }.primary:disabled { opacity: .5; cursor: not-allowed; }.primary.loading { background: #e8c66f; }
+.comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 24px; }
+.image-card { padding: 18px; }.image-card h2 { margin-bottom: 14px; }.image-card img { display: block; width: 100%; max-height: 520px; object-fit: contain; border-radius: 10px; background: #080c18; }
+.secondary { margin-top: 14px; color: #cfe9ff; background: #274578; }.detections { margin-top: 24px; }.section-heading { display: flex; justify-content: space-between; align-items: center; }.badge { background: #274578; color: #72e2c1; padding: 3px 9px; border-radius: 999px; font-weight: 700; }
+#detectionList { padding: 0; margin: 16px 0 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }.detection { border: 1px solid #344368; border-radius: 10px; padding: 12px; display: flex; justify-content: space-between; gap: 10px; }.detection span:last-child { color: #72e2c1; font-variant-numeric: tabular-nums; }.hidden { display: none; }
+@media (max-width: 720px) { .shell { padding: 34px 0; }.comparison { grid-template-columns: 1fr; } }
